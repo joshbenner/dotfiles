@@ -52,7 +52,7 @@
       - ncdu
       - ack
       - jq
-      - tealdeer
+      - tldr
       - telnet
       - htop
       - tree
